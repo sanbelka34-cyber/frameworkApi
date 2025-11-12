@@ -1,0 +1,10 @@
+baseUrl: "https://reqres.in"
+requestTimeout: 5000
+auth:
+  apiKey: ""
+  username: ""
+  password: ""
+logging:
+  enabled: true
+  logRequestAndResponse: true
+

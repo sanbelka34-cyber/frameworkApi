@@ -1,0 +1,14 @@
+{
+  "data": {
+    "id": 2,
+    "email": "janet.weaver@example.org",
+    "first_name": "Janet",
+    "last_name": "Weaver",
+    "avatar": "https://example.org/images/users/2.png"
+  },
+  "support": {
+    "url": "https://example.org/support",
+    "text": "Support contact"
+  }
+}
+
